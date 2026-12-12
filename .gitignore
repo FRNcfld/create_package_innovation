@@ -24,3 +24,8 @@ run-data
 
 # Files from Forge MDK
 forge*changelog.txt
+
+# 本地开发目录（不进版本库）
+logs/
+.vscode/
+.codegraph/
